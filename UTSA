@@ -1,0 +1,24 @@
+import React from 'react';
+
+function Logo({ className = "h-12", src }) {
+  if (src) {
+    return (
+      <img 
+        src={src} 
+        alt="UT San Antonio" 
+        className={className}
+      />
+    );
+  }
+
+  // Fallback text if no image provided
+  return (
+    <div className={className} style={{ display: 'flex', alignItems: 'center' }}>
+      <span style={{ fontSize: '1.5em', fontWeight: 'bold', color: '#0C2340' }}>
+        UT San Antonio
+      </span>
+    </div>
+  );
+}
+
+export default Logo;
